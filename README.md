@@ -17,4 +17,4 @@ compile the integrated library package (*.LibPkg) to generate an integrated libr
 
 Designed with Altium Designer 17, see [Wiki](https://github.com/FMCHUB/Lib_Altium/wiki) for more information.
 
-VISIT THE INCREDIBLE [FMCHUB](http://www.fmchub.com/)!
+VISIT THE INCREDIBLE [FMCHUB](https://www.iamelectronic.com/knowledge/fmc/)!
